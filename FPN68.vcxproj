@@ -134,8 +134,7 @@
       <SubSystem>Windows</SubSystem>
       <ModuleDefinitionFile>
       </ModuleDefinitionFile>
-      <AdditionalDependencies>C:\Users\olive\AppData\Roaming\EuroScope\UK-2504\Data\Plugin\dev\FPN68\EuroScopePlugInDll.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>C:\Users\olive\AppData\Roaming\EuroScope\UK-2504\Data\Plugin\dev\FPN68\EuroScopePlugInDll.lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>EuroScopePluginDLL.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Midl>
       <MkTypLibCompatible>false</MkTypLibCompatible>
